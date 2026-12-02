@@ -27,6 +27,11 @@ st.set_page_config(
 st.markdown(
     """
 <style>
+    /* Hide Streamlit internal menu, footer & toolbar */
+    #MainMenu {visibility: hidden !important;}
+    footer {visibility: hidden !important;}
+    [data-testid="stToolbar"] {visibility: hidden !important;}
+
     .stApp {
         background: linear-gradient(145deg, #eef2f7 0%, #e4e9f2 100%);
         color: #0f172a;
